@@ -1,0 +1,14 @@
+%% Assistant screen mockup
+flowchart TB
+  subgraph Header
+    A[<b>AI StudyHub</b>] --> B[Assistant]
+  end
+  subgraph Main
+    C[Input textarea\n("Paste notes or lecture text")] --> D[Generate Summary button]
+    D --> E[Summary output area\n(bullet list)]
+    C --- F[Options: quiz, explain, study plan]
+  end
+  subgraph Footer
+    G[Bottom Navigation: Dashboard | Tasks | Assistant | Notes | Settings]
+  end
+  Header --> Main --> Footer

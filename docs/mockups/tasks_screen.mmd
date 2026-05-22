@@ -1,0 +1,15 @@
+%% Tasks screen mockup
+flowchart TB
+  subgraph Header
+    A[<b>Tasks</b>] --> B[+ Add Task button]
+  end
+  subgraph Main
+    C[Search bar]
+    C --> D[Task tile 1\n(title, deadline, priority, actions)]
+    D --> E[Task tile 2]
+    E --> F[Task tile N]
+  end
+  subgraph Footer
+    G[Bottom Navigation: Dashboard | Tasks | Assistant | Notes | Settings]
+  end
+  Header --> Main --> Footer

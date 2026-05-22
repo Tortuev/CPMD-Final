@@ -1,0 +1,14 @@
+%% Dashboard screen mockup
+flowchart TB
+  subgraph Header
+    A[<b>Dashboard</b>] --> B[Welcome card | Profile]
+  end
+  subgraph Main
+    C[Metric cards: XP, Streak, Tasks Done]
+    C --> D[Chart: Focus over time]
+    D --> E[Upcoming tasks list]
+  end
+  subgraph Footer
+    G[Bottom Navigation: Dashboard | Tasks | Assistant | Notes | Settings]
+  end
+  Header --> Main --> Footer

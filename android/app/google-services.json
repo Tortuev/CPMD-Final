@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "518802414925",
+    "firebase_url": "https://studyhub-ap-default-rtdb.firebaseio.com",
+    "project_id": "studyhub-ap",
+    "storage_bucket": "studyhub-ap.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:518802414925:android:f44ab543f36efc7fd52b04",
+        "android_client_info": {
+          "package_name": "com.studyhub.ai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAhwH8rLNTEnG9VSmpxzKX_3o3d2kXj2GI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:518802414925:android:4b1521c4af8d3769d52b04",
+        "android_client_info": {
+          "package_name": "com.studyhub.ai_studyhub"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAhwH8rLNTEnG9VSmpxzKX_3o3d2kXj2GI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
